@@ -20,7 +20,7 @@ from clawbridge.server.routes.tasks import router as tasks_router
 from clawbridge.server.routes.engines import router as engines_router
 from clawbridge.server.routes.config_routes import router as config_router
 from clawbridge.server.routes.ws import router as ws_router
-from clawbridge.server.routes.vente_parser_routes import router as vente_router
+from clawbridge.server.routes.axeane_routes import router as axeane_router
 
 logger = logging.getLogger(__name__)
 
@@ -77,7 +77,7 @@ def create_app() -> FastAPI:
     app.include_router(engines_router, prefix="/api/engines", tags=["engines"])
     app.include_router(config_router, prefix="/api/config", tags=["config"])
     app.include_router(ws_router, tags=["websocket"])
-    app.include_router(vente_router)
+    app.include_router(axeane_router)
 
     # Health check
     @app.get("/health")
