@@ -1,0 +1,15 @@
+{
+  "_comment": "Plan Comptable Tunisien — Axeane Vente Parser account reference",
+  "journal_vente": "VT",
+  "accounts": {
+    "client":           { "code": "411000", "label": "CLIENTS" },
+    "client_alt":       { "code": "411100", "label": "CLIENTS (filiale)" },
+    "ht_tva19":         { "code": "707019", "label": "VT DE MARCHANDISE" },
+    "ht_tva7":          { "code": "707007", "label": "HTVA 7%" },
+    "tva_collectee":    { "code": "436710", "label": "TVA collectée" },
+    "caisse":           { "code": "541100", "label": "CAISSE" },
+    "rounding_gain":    { "code": "736000", "label": "Ajustement arrondi millime" }
+  },
+  "tva_rates": [7, 19],
+  "rounding_tolerance_tnd": 0.001
+}

@@ -196,3 +196,22 @@ class ApprovalResponse(BaseModel):
     step_id: str
     approved: bool
     trust_domain: bool = False  # If true, auto-approve future actions on this domain
+
+
+# ---------------------------------------------------------------------------
+# Axeane Vente Parser schemas
+# ---------------------------------------------------------------------------
+
+class VenteJournalLine(BaseModel):
+    account: str
+    debit: float
+    credit: float
+    label: str
+
+
+class VenteJournalEntry(BaseModel):
+    docRef: str
+    date: str
+    journal: str = "VT"
+    balanced: bool
+    lines: list[VenteJournalLine]
